@@ -1,13 +1,8 @@
 {
-  "functions": {
-    "api/index.js": {
-      "runtime": "@vercel/node@2"
-    }
-  },
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "api/index.js"
+      "dest": "/api/index.js"
     }
   ]
 }
